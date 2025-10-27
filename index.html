@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0a0a0a;
+      color: white;
+      font-family: 'Courier New', monospace;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-container {
+      background: #1a1a1a;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px limegreen;
+      width: 320px;
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: limegreen;
+      border: none;
+      color: black;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #00ff88;
+    }
+
+    #hacked-message {
+      display: none;
+      color: red;
+      font-size: 22px;
+      text-shadow: 0 0 10px red;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container" id="login-box">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="hacked-message">
+    <h1>⚠️ You have been hacked! ⚠️</h1>
+    <p>Just kidding — this is only a harmless prank 😄</p>
+  </div>
+
+  <script>
+    function login() {
+      // hide the login box
+      document.getElementById('login-box').style.display = 'none';
+      // show the message
+      document.getElementById('hacked-message').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
